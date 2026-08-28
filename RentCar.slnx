@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="RentCar.Api/RentCar.Api.csproj" />
+  <Project Path="RentCar.Business/RentCar.Business.csproj" />
+  <Project Path="RentCar.Core/RentCar.Core.csproj" />
+  <Project Path="RentCar.Data/RentCar.Data.csproj" />
+</Solution>

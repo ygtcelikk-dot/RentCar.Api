@@ -1,0 +1,11 @@
+services:
+  rentcar_postgres:
+    image: postgres:latest
+    container_name: rentcar_postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 123456
+      POSTGRES_DB: RentCarDb
+    ports:
+      - "5432:5432"
+    restart: always
