@@ -1,5 +1,4 @@
-﻿using System.Threading.Tasks;
-using RentCar.Core.UnitOfWorks;
+﻿using RentCar.Core.UnitOfWorks;
 using RentCar.Data.Contexts;
 
 namespace RentCar.Data.UnitOfWorks

@@ -33,14 +33,14 @@ namespace RentCar.Api.Controllers
         }
 
         [HttpPost]
-        public async Task<IActionResult> Add(T entity)
+        public virtual async Task<IActionResult> Add(T entity)
         {
             var addedEntity = await _service.AddAsync(entity);
             return Created(string.Empty, addedEntity);
         }
 
         [HttpPut]
-        public async Task<IActionResult> Update(T entity)
+        public virtual async Task<IActionResult> Update(T entity)
         {
             await _service.UpdateAsync(entity);
             return NoContent();
